@@ -67,7 +67,6 @@ Booklight #17/#19，以及 Fulcrum 的交互/发布与功能切片。开放 PR �
 | fulcrum | P1 | 已有 cross-platform-interaction.md 与 #36 收敛交互，#72/#73 是公证/真实更新门禁，多条新功能PR正在推进。未来 Pro 若直接收费既有剪贴板/快捷键会破坏免费基线。 | [审查 issue](https://github.com/turlamai/fulcrum/issues/88) |
 | publy | P1 | README/AGENTS 的 M0 design 标记与0.8.3发布/日常dogfooding冲突。AGENTS 记录 WebSocket query key，需要审计URL/代理日志泄漏；它是TypeScript发布服务加Racket旁路，不应为统一技术栈重写。 | [审查 issue](https://github.com/turlamai/publy/issues/7) |
 | syncpilot | P2 | README诚实说明更新只下载验签tar.gz、应用需手动解压；已有0.8.4分发和acceptance。该产品被组合列为保活，不应再扩大重写或跨端工作。 | [审查 issue](https://github.com/turlamai/syncpilot/issues/10) |
-| relaypilot | P2 | 源码仓库可访问、README明确无可运行VPN/TUN/UI，而PORTFOLIO仍写无公开仓库。许可是专有，源码可访问不等于开源。 | [审查 issue](https://github.com/turlamai/relaypilot/issues/1) |
 | podlens | P1 | README与app/core/config.rkt明确将api-key存本地JSON；现有#11/#12补Linux功能和试听，不能重写活动共享层。平台图仍只有macOS/Windows，当前有Linux宿主。 | [审查 issue](https://github.com/turlamai/podlens/issues/13) |
 | payback | P0 | PRICING仍规划桌面10设备限制/付费导出/全平台包与早鸟，site/index.html也预告桌面Pro；与PORTFOLIO的MIT桌面永久免费相冲突。#17/#18/#19正在统一同步与三端布局。 | [审查 issue](https://github.com/turlamai/payback/issues/20) |
 | booklight | P1 | README把三端阅读/主题/批注统称完成，#17/#19仍在做PDF night/EPUB annotations；必须区分main功能与已发布包。reader有数据/编辑风险，不宜直接扩手机端。 | [审查 issue](https://github.com/turlamai/booklight/issues/20) |
@@ -144,7 +143,6 @@ cancelled 与 skipped 均未当作通过。执行前重新检查当前状态。
 | fulcrum | main | [f9b01e2](https://github.com/turlamai/fulcrum/tree/f9b01e2be6b7d28f081aac8ee7b47979944d1c46) | v0.13.2 |
 | publy | main | [4be6099](https://github.com/turlamai/publy/tree/4be60990cf6cb1a5ace08fe6278fdb7f4e917838) | 0.8.3 |
 | syncpilot | main | [1e485e1](https://github.com/turlamai/syncpilot/tree/1e485e17599833fb0e31eba341fbedd59ab5b903) | v0.8.4 |
-| relaypilot | main | [a16463f](https://github.com/turlamai/relaypilot/tree/a16463f68d275aa3aad7514a090e68cd61677bd5) | 无可核验发布 |
 | podlens | main | [40acec2](https://github.com/turlamai/podlens/tree/40acec2cbdd22097ae7fdf26b023ceb57085aee5) | v0.3.0 |
 | payback | — | 用户确认已删除（2026-11-23） | 退出当前组合 |
 | booklight | main | [06e0331](https://github.com/turlamai/booklight/tree/06e033192be4bbce3ad6e4781291c372af728a6d) | v0.7.0 |
