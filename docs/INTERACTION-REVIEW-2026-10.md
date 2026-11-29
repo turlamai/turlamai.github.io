@@ -45,7 +45,6 @@ P1 means the issue should precede related feature expansion or public-readiness 
 | gPTP Studio | align the GTK session workflow and acceptance checklist with the actual product | P1 | [#40](https://github.com/turlamai/gptp-studio/issues/40) |
 | Publy | make preview, draft delivery and public publishing distinct product states | P1 | [#7](https://github.com/turlamai/publy/issues/7) |
 | SyncPilot | preserve the small daemon handoff and verify escape/recovery paths | P2 | [#10](https://github.com/turlamai/syncpilot/issues/10) |
-| RelayPilot | keep the first desktop decision task bounded | P2 | [#1](https://github.com/turlamai/relaypilot/issues/1) |
 | Rivet | validate native interaction recipes using the audited consumer failures | P1 | [#314](https://github.com/turlamai/rivet/issues/314) |
 | Glaze | qualify shared-web interaction through a real consumer recovery task | P1 | [#76](https://github.com/turlamai/glaze/issues/76) |
 | Keel | retain the small contract library and validate developer onboarding | P2 | [existing #6](https://github.com/turlamai/keel/issues/6) |
@@ -91,7 +90,6 @@ Each source link pins the reviewed commit. Newer default branches and open PRs m
 | gptp-studio | [`ba499fd`](https://github.com/turlamai/gptp-studio/tree/ba499fd55029d91ccbfbb5b2a7cc8941964fb9d5) | [docs/ux-acceptance.md:3](https://github.com/turlamai/gptp-studio/blob/ba499fd55029d91ccbfbb5b2a7cc8941964fb9d5/docs/ux-acceptance.md#L3) |
 | publy | [`01143ce`](https://github.com/turlamai/publy/tree/01143ce5740b8c2c08503c8161e7a2c307e5e324) | [docs/design.md:3](https://github.com/turlamai/publy/blob/01143ce5740b8c2c08503c8161e7a2c307e5e324/docs/design.md#L3) |
 | syncpilot | [`ec72a25`](https://github.com/turlamai/syncpilot/tree/ec72a251b1650fd37839de4e5577d55d2cb9ded8) | [linux/src/main.cpp:459](https://github.com/turlamai/syncpilot/blob/ec72a251b1650fd37839de4e5577d55d2cb9ded8/linux/src/main.cpp#L459) |
-| relaypilot | [`1e96d78`](https://github.com/turlamai/relaypilot/tree/1e96d78ebb3a82f3d73f05767d4cce46538c0b5e) | [PRODUCT.md:11](https://github.com/turlamai/relaypilot/blob/1e96d78ebb3a82f3d73f05767d4cce46538c0b5e/PRODUCT.md#L11) |
 | rivet | [`1ced9e9`](https://github.com/turlamai/rivet/tree/1ced9e9e898173d9b95a9fdd0e746ef822b6c51a) | [docs/agent-native.md:227](https://github.com/turlamai/rivet/blob/1ced9e9e898173d9b95a9fdd0e746ef822b6c51a/docs/agent-native.md#L227) |
 | glaze | [`4156dca`](https://github.com/turlamai/glaze/tree/4156dca8bff865159c4801756c48ef23bca1e4d5) | [docs/USING.md:5](https://github.com/turlamai/glaze/blob/4156dca8bff865159c4801756c48ef23bca1e4d5/docs/USING.md#L5) |
 | keel | [`6fc1ba5`](https://github.com/turlamai/keel/tree/6fc1ba5e0ab9fead489a95f3e78472cecfcf1670) | [docs/USING.md:7](https://github.com/turlamai/keel/blob/6fc1ba5e0ab9fead489a95f3e78472cecfcf1670/docs/USING.md#L7) |
