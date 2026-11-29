@@ -32,7 +32,6 @@ These are channel candidates, conditional on a product's actual supported platfo
 | Publy | Free CLI/plugin/self-host route first; controlled hosted pilot before any public service offer. Web hosting needs no Apple/Windows developer account. Apply desktop rules only if an actual desktop distribution is introduced and qualified. |
 | Threadly | Maintenance first; signed direct desktop builds on supported platforms. Store submission only after the existing sign-in/read/update loop is proven. No mobile expansion from this decision. |
 | SyncPilot | Maintain the qualified Linux/Resilio integration; no new Apple/Windows account requirement or automatic cross-platform port. |
-| RelayPilot | Architecture experiment; no production/Store availability claim before a useful executable product and its platform gates exist. |
 | Rivet, Glaze, Keel, Permit, Commerce | Library/source packages retain existing licenses and release verification. Framework examples can use development signing. A future standalone distributed binary gets its own channel assessment; an SDK release does not require a store membership. |
 | jrtx.site, Pitboard, Racket Programming, Yinwang Archive | Website/content delivery and publishing recovery; no desktop developer account requirement. Keep this maintainer policy out of customer homepage navigation. |
 
