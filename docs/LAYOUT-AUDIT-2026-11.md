@@ -16,7 +16,7 @@ only per the internal-docs exemption).
   someip: `(define name)` added; someip `test-omit-paths` + commerce
   `source-omit-files '("deploy")'` + keel `source-omit-files '("site")'`;
   sonar pins `switchboard #:version "0.1"`.
-- keyward, podlens, threadly, relaypilot: engine moved from `app/` to
+- keyward, podlens, threadly: engine moved from `app/` to
   `racket/` (rivet.rktd backend paths, scripts, CI, hosts, docs updated;
   `app/` keeps shell meaning). keyward acceptance manifest added (honest
   two-suite list); threadly got package identity (`racket/info.rkt`),
@@ -74,11 +74,6 @@ runs can be superseded manually).
   postly) vs Apache-2.0 commercial-adjacent libraries (permit, commerce,
   foreman, graft, sonar, switchboard, ed25519, someip), BUSL/AGPL products.
   Deliberate split; no alignment change.
-- relaypilot root identity: delegated to `rivet.rktd` with
-  `scripts/check-release-version.sh` already wired into ci.yml — no VERSION
-  file added (a third version copy would be a defect).
-- relaypilot `apple/`+`android/` placeholder dirs: kept for the mobile
-  roadmap; do not delete.
 - obsidian-postly manifest id `postly-publisher` ≠ repo name: first-public
   id, changing it orphans installs; divergence documented in README.
 - yinwang-archive Chinese post filenames: faithful archive (original titles
