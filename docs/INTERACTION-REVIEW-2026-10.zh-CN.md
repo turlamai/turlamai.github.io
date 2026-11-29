@@ -45,7 +45,6 @@ P1 应先于相关功能扩张或公开就绪承诺，P2 是有界维护/开发�
 | gPTP Studio | 专业工具方向成立，但现有验收仍指向旧界面，不能据此宣布新版 GTK 体验完成。 | P1 | [#40](https://github.com/turlamai/gptp-studio/issues/40) |
 | Publy | 保留写作现场的预览与草稿投递；旧设计和路线中的群发、商店与开卖指令需要收敛。 | P1 | [#7](https://github.com/turlamai/publy/issues/7) |
 | SyncPilot | 两态启动/官方 Web UI 的边界合理；优先补失效时可理解的恢复入口。 | P2 | [#10](https://github.com/turlamai/syncpilot/issues/10) |
-| RelayPilot | 目前没有原生产品界面可评为好坏；第一版应聚焦导入、连接状态与决策解释。 | P2 | [#1](https://github.com/turlamai/relaypilot/issues/1) |
 | Rivet | 已有指导方向正确；需要用真实产品的失败场景验证手册和脚手架。 | P1 | [#314](https://github.com/turlamai/rivet/issues/314) |
 | Glaze | 共享页面能改善结构一致性，但不能自动解决键盘可达和错误恢复。 | P1 | [#76](https://github.com/turlamai/glaze/issues/76) |
 | Keel | 无消费界面可评；现有小契约库边界合理，本轮不为凑数量新建 issue。 | P2 | [existing #6](https://github.com/turlamai/keel/issues/6) |
@@ -91,7 +90,6 @@ P1 应先于相关功能扩张或公开就绪承诺，P2 是有界维护/开发�
 | gptp-studio | [`ba499fd`](https://github.com/turlamai/gptp-studio/tree/ba499fd55029d91ccbfbb5b2a7cc8941964fb9d5) | [docs/ux-acceptance.md:3](https://github.com/turlamai/gptp-studio/blob/ba499fd55029d91ccbfbb5b2a7cc8941964fb9d5/docs/ux-acceptance.md#L3) |
 | publy | [`01143ce`](https://github.com/turlamai/publy/tree/01143ce5740b8c2c08503c8161e7a2c307e5e324) | [docs/design.md:3](https://github.com/turlamai/publy/blob/01143ce5740b8c2c08503c8161e7a2c307e5e324/docs/design.md#L3) |
 | syncpilot | [`ec72a25`](https://github.com/turlamai/syncpilot/tree/ec72a251b1650fd37839de4e5577d55d2cb9ded8) | [linux/src/main.cpp:459](https://github.com/turlamai/syncpilot/blob/ec72a251b1650fd37839de4e5577d55d2cb9ded8/linux/src/main.cpp#L459) |
-| relaypilot | [`1e96d78`](https://github.com/turlamai/relaypilot/tree/1e96d78ebb3a82f3d73f05767d4cce46538c0b5e) | [PRODUCT.md:11](https://github.com/turlamai/relaypilot/blob/1e96d78ebb3a82f3d73f05767d4cce46538c0b5e/PRODUCT.md#L11) |
 | rivet | [`1ced9e9`](https://github.com/turlamai/rivet/tree/1ced9e9e898173d9b95a9fdd0e746ef822b6c51a) | [docs/agent-native.md:227](https://github.com/turlamai/rivet/blob/1ced9e9e898173d9b95a9fdd0e746ef822b6c51a/docs/agent-native.md#L227) |
 | glaze | [`4156dca`](https://github.com/turlamai/glaze/tree/4156dca8bff865159c4801756c48ef23bca1e4d5) | [docs/USING.md:5](https://github.com/turlamai/glaze/blob/4156dca8bff865159c4801756c48ef23bca1e4d5/docs/USING.md#L5) |
 | keel | [`6fc1ba5`](https://github.com/turlamai/keel/tree/6fc1ba5e0ab9fead489a95f3e78472cecfcf1670) | [docs/USING.md:7](https://github.com/turlamai/keel/blob/6fc1ba5e0ab9fead489a95f3e78472cecfcf1670/docs/USING.md#L7) |
