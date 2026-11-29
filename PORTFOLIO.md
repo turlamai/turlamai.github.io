@@ -39,7 +39,6 @@ Bitsmith and Layerly are **early-stage products in direct development**, not ver
 
 InkVault (formerly Yinwang Blog Archive) is retired from the active portfolio by owner decision on 2026-11-26. Existing historical materials may be retained subject to copyright and correction/removal requests; no scheduled source crawl or product promotion.
 
-RelayPilot was discontinued by owner decision on 2026-11-29. It is excluded from active development, release, site promotion and portfolio acceptance. Repository deletion is a separate administrative operation.
 
 ## Shared libraries
 
