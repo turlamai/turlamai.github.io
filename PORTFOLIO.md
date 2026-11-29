@@ -21,7 +21,7 @@ This is **not** a promise that every future edition will be free forever. Any fu
 
 | Group | Products | Current scope |
 | --- | --- | --- |
-| Everyday tools | Taskly, Fulcrum, MoveBit, Keyward, TermPilot, RelayPilot, Layerly | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
+| Everyday tools | Taskly, Fulcrum, MoveBit, Keyward, TermPilot, Layerly | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
 | Reading | Booklight, PodLens, HackDigest | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans |
 | Automotive | Autarx, FlashPilot, gPTP Studio, Bitsmith | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
 | Community and free tools | Threadly, SyncPilot, Pitboard | Free community tools, accurately labeled; no paywalls |
