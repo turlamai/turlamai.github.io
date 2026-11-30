@@ -2,7 +2,7 @@
 
 **English** · [简体中文](PORTFOLIO.zh-CN.md)
 
-**Decision revision: 2026-11-30-keyward-infra.** Amends the 2026-11-25-regexmate-delist decision: Keyward is reclassified from portfolio product to shared family infrastructure (owner sign-off 2026-11-30) — it remains the family's update-signing key custodian, its public product surface freezes (no release cadence; the site and handbook stop updating), and the rivet→glaze re-line (keyward#34) is cancelled; the app stays on its current rivet pin until the family UI breaks it. RegexMate remains delisted per the 2026-11-25 decision. MoveBit stays in commercialization with its narrowed macOS + Windows scope; Taskly, Booklight and PodLens re-line from rivet to glaze; Fulcrum stays quality-first as the three-platform flagship.
+**Decision revision: 2026-11-25-regexmate-delist.** Amends the 2026-11-23-payback-delist decision (which had removed Payback from the portfolio): RegexMate is delisted and its repository deleted by owner decision (2026-11-25) — the project does not fit the portfolio's goals. MoveBit stays in commercialization with its narrowed macOS + Windows scope; Taskly, Booklight and PodLens re-line from rivet to glaze; Fulcrum stays quality-first as the three-platform flagship.
 
 ## Current rule
 
@@ -21,7 +21,7 @@ This is **not** a promise that every future edition will be free forever. Any fu
 
 | Group | Products | Current scope |
 | --- | --- | --- |
-| Everyday tools | Taskly, Fulcrum, MoveBit, TermPilot, Layerly | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
+| Everyday tools | Taskly, Fulcrum, MoveBit, Keyward, TermPilot, Layerly | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
 | Reading | Booklight, PodLens, HackDigest | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans |
 | Automotive | Autarx, FlashPilot, gPTP Studio, Bitsmith | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
 | Community and free tools | Threadly, SyncPilot, Pitboard | Free community tools, accurately labeled; no paywalls |
@@ -41,7 +41,7 @@ InkVault (formerly Yinwang Blog Archive) is retired from the active portfolio by
 
 ## Shared libraries
 
-Rivet, Glaze, Keel and protocol/tool libraries remain infrastructure. **Keyward is family infrastructure too** (2026-11-30): the desktop custodian for the family's update-signing keys, maintained for internal release discipline rather than as a portfolio product — no marketing and no release cadence; its repository and manual stay public under their licenses. Permit and Commerce remain valid general-purpose libraries and may support Publy; halt product-family licensing rollouts to other apps. Preserve the libraries' licenses, security fixtures, cryptographic verification and compatibility tests. Do not delete legitimate Publy dependencies or confuse source licensing with commercial access gates.
+Rivet, Glaze, Keel and protocol/tool libraries remain infrastructure. Permit and Commerce remain valid general-purpose libraries and may support Publy; halt product-family licensing rollouts to other apps. Preserve the libraries' licenses, security fixtures, cryptographic verification and compatibility tests. Do not delete legitimate Publy dependencies or confuse source licensing with commercial access gates.
 
 ## Delivery gates across all products
 

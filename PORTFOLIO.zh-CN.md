@@ -2,7 +2,7 @@
 
 [English](PORTFOLIO.md) · **简体中文**
 
-**决策版本：2026-11-30-keyward-infra。** 修订 2026-11-25-regexmate-delist 决策：Keyward 由产品改记为家族共享基础设施（owner 签字 2026-11-30）——它继续作为家族更新签名密钥的保管工具，公开产品面冻结（不再排期发版；站点与手册停止更新），rivet→glaze 换线（keyward#34）撤销；应用留在现役 rivet pin 上，家族 UI 升级破坏它时才修。RegexMate 维持 2026-11-25 的下架决定。MoveBit 保留商业化及收窄后的 macOS + Windows 范围；Taskly、Booklight、PodLens 由 rivet 线改为 glaze 线；Fulcrum 保持 quality-first，定位三平台旗舰。
+**决策版本：2026-11-25-regexmate-delist。** 修订 2026-11-23-payback-delist 决策（该决策已将 Payback 移出产品组合）：维护者决定（2026-11-25）将 RegexMate 下架并删除其仓库——该项目不符合产品组合的目标。MoveBit 保留商业化及收窄后的 macOS + Windows 范围；Taskly、Booklight、PodLens 由 rivet 线改为 glaze 线；Fulcrum 保持 quality-first，定位三平台旗舰。
 
 ## 当前规则
 
@@ -21,7 +21,7 @@
 
 | 分类 | 产品 | 当前原则 |
 | --- | --- | --- |
-| 日常工具 | Taskly、Fulcrum、MoveBit、TermPilot、Layerly | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
+| 日常工具 | Taskly、Fulcrum、MoveBit、Keyward、TermPilot、Layerly | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
 | 阅读学习 | Booklight、PodLens、HackDigest | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro |
 | 汽车工程 | Autarx、FlashPilot、gPTP Studio、Bitsmith | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
 | 社区与免费工具 | Threadly、SyncPilot、Pitboard | 免费社区工具，真实标注状态，不设付费门禁 |
@@ -39,7 +39,7 @@ Bitsmith 和 Layerly 是**早期直接开发的产品**，尚无验证过的安�
 
 ## 通用基础库
 
-Rivet、Glaze、Keel 与协议库仍是基础设施。**Keyward 也是家族基础设施**（2026-11-30）：家族更新签名密钥的桌面保管工具，为内部发布纪律而维护，不再作为组合产品运营——不做营销、不排期发版；仓库与手册按原许可保持公开。Permit、Commerce 保留为可复用开源库，也可服务 Publy，但停止向其他产品铺设商业授权。维护现有开源许可、加密验证、安全测试和兼容性，不得破坏 Publy 所依赖的实际接口。
+Rivet、Glaze、Keel 与协议库仍是基础设施；Permit、Commerce 保留为可复用开源库，也可服务 Publy，但停止向其他产品铺设商业授权。维护现有开源许可、加密验证、安全测试和兼容性，不得破坏 Publy 所依赖的实际接口。
 
 ## 全产品交付门禁
 
