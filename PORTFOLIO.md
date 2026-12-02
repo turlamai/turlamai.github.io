@@ -24,14 +24,14 @@ This is **not** a promise that every future edition will be free forever. Any fu
 
 | Group | Products | Current scope |
 | --- | --- | --- |
-| Everyday tools | Taskly, Fulcrum, MoveBit, TermPilot, Layerly | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
+| Everyday tools | Taskly, Fulcrum, MoveBit, TermPilot | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
 | Reading | Booklight, PodLens, HackDigest | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans |
 | Automotive | Autarx, FlashPilot, gPTP Studio, Bitsmith | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
 | Community and free tools | Threadly, SyncPilot | Free community tools, accurately labeled; no paywalls |
 | Publishing | **Publy**, **Pitboard** | Active commercial exceptions: Publy under its PRICING decision's gates and open work; Pitboard as the paid automotive weekly journal under repo decision `2026-12-paid-journal-1` |
 | Content | Racket Programming | Publication and attribution, not products to paywall |
 
-Bitsmith and Layerly are **early-stage products in direct development**, not verified packaged installers. Never use a "Download" CTA for a product without a real tested artifact. Each product owns its accurate maturity, platform, privacy, feedback and release details; the portal is an index, not runtime acceptance evidence.
+Bitsmith is **an early-stage product in direct development**, not a verified packaged installer. Never use a "Download" CTA for a product without a real tested artifact. Each product owns its accurate maturity, platform, privacy, feedback and release details; the portal is an index, not runtime acceptance evidence.
 
 ## Platform and line changes — shipped (2026-11-19 decision, landed 2026-11-23)
 

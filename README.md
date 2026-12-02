@@ -26,7 +26,6 @@ Most applications remain development previews. Each page and paired user guide d
 | [Threadly](https://threadly.jrtx.site/) | Read and search the Racket community forum in a native desktop window. |
 | [SyncPilot](https://syncpilot.jrtx.site/) | Manage the official Resilio Sync daemon from a Linux desktop window. |
 | [Bitsmith](https://bitsmith.jrtx.site/) | Prototype workbench for inspecting and safely editing HEX, S19 and BIN firmware images; no production installer. |
-| [Layerly](https://layerly.jrtx.site/) | Early 3D printing workbench prototype for local design, slicing and print history; no production installer. |
 
 [About and privacy](docs/ABOUT.md). Chinese books and third-party archives retain the original content language.
 
