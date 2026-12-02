@@ -63,7 +63,6 @@ Booklight #17/#19，以及 Fulcrum 的交互/发布与功能切片。开放 PR �
 | movebit | P1 | main README 仍把 native in-app update 列为待办，而本地/远端提交标题和 CHANGELOG 已描述0.5.0更新适配。快照最新 published release 仍为0.4.0；main、tag、published 必须分别表述。 | [审查 issue](https://github.com/turlamai/movebit/issues/48) |
 | hackdigest | P1 | backend/main.rkt 仅 macOS 默认 native，Windows/Linux 默认 HTTP；框架1.0计划已把该差距列为 gate。README 的 fair-use unlimited 没有可核验预算，AGENTS 很短，缺完整入口。 当前默认分支树未见 glaze.rktd/schema baseline，与框架计划中的消费者进度叙述不符，须复核。 | [审查 issue](https://github.com/turlamai/hackdigest/issues/2) |
 | threadly | P1 | README 仍称 read-only/no credentials/macOS shell，同时 M1–M3 勾选三端登录回帖、通知与AI；仓库没有 rivet-acceptance.rktd。维护产品需要真实交付证据，无需自动扩展移动端。 | [审查 issue](https://github.com/turlamai/threadly/issues/1) |
-| regexmate | P0 | LICENSE Additional Use Grant 明确允许 internal production、CI 与 agents；主站 PORTFOLIO 却把团队/商业 CI 作为收费边界。已有 #3 记录换照，不能把现行许可描述成企业内部使用需付费。 | [审查 issue](https://github.com/turlamai/regexmate/issues/4) |
 | fulcrum | P1 | 已有 cross-platform-interaction.md 与 #36 收敛交互，#72/#73 是公证/真实更新门禁，多条新功能PR正在推进。未来 Pro 若直接收费既有剪贴板/快捷键会破坏免费基线。 | [审查 issue](https://github.com/turlamai/fulcrum/issues/88) |
 | publy | P1 | README/AGENTS 的 M0 design 标记与0.8.3发布/日常dogfooding冲突。AGENTS 记录 WebSocket query key，需要审计URL/代理日志泄漏；它是TypeScript发布服务加Racket旁路，不应为统一技术栈重写。 | [审查 issue](https://github.com/turlamai/publy/issues/7) |
 | syncpilot | P2 | README诚实说明更新只下载验签tar.gz、应用需手动解压；已有0.8.4分发和acceptance。该产品被组合列为保活，不应再扩大重写或跨端工作。 | [审查 issue](https://github.com/turlamai/syncpilot/issues/10) |
@@ -74,8 +73,7 @@ Booklight #17/#19，以及 Fulcrum 的交互/发布与功能切片。开放 PR �
 | yinwang-archive | P2 | 这是内容归档项目，不应用桌面更新/收费基线；最新master与gh-pages分支均需保留其部署用途。 | [审查 issue](https://github.com/turlamai/yinwang-archive/issues/5) |
 | racket-programming | P2 | 在线书属于免费社区内容，需用示例可运行、导航和勘误作为交付标准。代码书不应继承桌面产品的移动/许可队列。 | [审查 issue](https://github.com/turlamai/racket-programming/issues/8) |
 
-用户已确认 Keepsake / Moonbeam 等本轮找不到的仓库已删除；Payback 于 2026-11-23、
-RegexMate 于 2026-11-25 经维护者决定下架并删除仓库。Keepsake / Moonbeam / Payback / RegexMate
+用户已确认 Keepsake / Moonbeam 等本轮找不到的仓库已删除；Payback 于 2026-11-23 经维护者决定下架并删除仓库。Keepsake / Moonbeam / Payback
 退出当前产品组合，不再作为来源待补、待恢复或待收费项目。主站残留产品卡、进度入口、
 导航、双语文案与文档引用应清理；历史审查记录保留删除事实，不据此重建仓库。
 
@@ -88,8 +86,7 @@ Autarx/FlashPilot 需要真实工程规模和硬件可靠性证据。
 本地产品：永久使用 + 明确的 365 天更新窗，新增便利形成 Pro，不追收既有免费能力。
 BYOK 模型费用属于用户选定服务商，不能藏进软件权益。HackDigest/Publy 仅为真实托管
 价值收有界订阅，先量测成本再定公开套餐。Payback 桌面永久免费，未来移动商店分发
-另行验证，不预售多平台包。RegexMate 既有 internal production/CI/agent grant
-必须保留，Pro 是新增协作与支持，不是企业身份税。
+另行验证，不预售多平台包。
 
 价格数字只在准备收费的产品 PRICING 中发布；不在主站预告。gptp 现有公开价格先
 保持不变。源码许可、官方产品权益、托管服务三者不混写。团队 named seats、设备数、
@@ -138,7 +135,6 @@ cancelled 与 skipped 均未当作通过。执行前重新检查当前状态。
 | movebit | main | [9be4869](https://github.com/turlamai/movebit/tree/9be48696e2a2a5cf82d31cba1d2b8c2246b7c870) | v0.4.0 |
 | hackdigest | main | [fb5dc6b](https://github.com/turlamai/hackdigest/tree/fb5dc6b28de7a73149017d5201c0ec7e40932951) | v0.3.1 |
 | threadly | main | [f305dbb](https://github.com/turlamai/threadly/tree/f305dbbe9fa53703ca13d856aaf36eda590556dd) | v0.13.0 |
-| regexmate | — | 用户确认已删除（2026-11-25） | 退出当前组合 |
 | fulcrum | main | [f9b01e2](https://github.com/turlamai/fulcrum/tree/f9b01e2be6b7d28f081aac8ee7b47979944d1c46) | v0.13.2 |
 | publy | main | [4be6099](https://github.com/turlamai/publy/tree/4be60990cf6cb1a5ace08fe6278fdb7f4e917838) | 0.8.3 |
 | syncpilot | main | [1e485e1](https://github.com/turlamai/syncpilot/tree/1e485e17599833fb0e31eba341fbedd59ab5b903) | v0.8.4 |

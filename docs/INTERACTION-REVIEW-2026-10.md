@@ -6,8 +6,6 @@ Reviewed 2026-10-23. This is a dated architecture/design review and implementati
 
 > Status note (2026-11-23): Payback was delisted and its repository deleted by owner decision. Its rows and anchors below are historical review evidence only; do not route new work to them.
 >
-> Status note (2026-11-25): RegexMate was delisted and its repository deleted by owner decision. Its rows and anchors below are historical review evidence only; do not route new work to them.
-
 ## Evidence and limits
 
 All 25 repositories were exported from pinned default-branch commits into isolated review directories. Review covered product positioning, design/acceptance documents and representative native/shared-web interaction code, with 63 checked source anchors. It is not a line-by-line audit of every file. Existing open issues/PRs were inspected to retain active ownership and avoid duplicating existing queues.
@@ -40,7 +38,6 @@ P1 means the issue should precede related feature expansion or public-readiness 
 | Booklight | expose annotation persistence failures and preserve recovery | P1 | [#20](https://github.com/turlamai/booklight/issues/20) |
 | Fulcrum | retain the interaction grammar and qualify compact/native behavior | P1 | [#36](https://github.com/turlamai/fulcrum/issues/36) |
 | PodLens | define a compact listening layout and an operable transcript seek path | P1 | [#14](https://github.com/turlamai/podlens/issues/14) |
-| RegexMate | give match inspection one keyboard-accessible cross-platform meaning | P1 | [#5](https://github.com/turlamai/regexmate/issues/5) |
 | gPTP Studio | align the GTK session workflow and acceptance checklist with the actual product | P1 | [#40](https://github.com/turlamai/gptp-studio/issues/40) |
 | Publy | make preview, draft delivery and public publishing distinct product states | P1 | [#7](https://github.com/turlamai/publy/issues/7) |
 | SyncPilot | preserve the small daemon handoff and verify escape/recovery paths | P2 | [#10](https://github.com/turlamai/syncpilot/issues/10) |
@@ -66,7 +63,7 @@ P1 means the issue should precede related feature expansion or public-readiness 
 - [publy documentation PR](https://github.com/turlamai/publy/pull/9): proposed correction; runtime defects and acceptance remain open.
 - [gptp-studio documentation PR](https://github.com/turlamai/gptp-studio/pull/41): proposed correction; runtime defects and acceptance remain open.
 
-Nine new UX issues and fourteen existing issue updates carry the substantive review. Eight existing product handoff issues additionally link to the new UX task. RegexMate's prior licensing issue is closed and was not reopened; its new interaction issue is routed here. Do not close implementation issues just because their design documentation was merged. Existing conversations must refresh at the next slice; links are not acknowledgement or completion.
+Nine new UX issues and fourteen existing issue updates carry the substantive review. Eight existing product handoff issues additionally link to the new UX task. Do not close implementation issues just because their design documentation was merged. Existing conversations must refresh at the next slice; links are not acknowledgement or completion.
 
 ## Source snapshots and evidence
 
@@ -84,7 +81,6 @@ Each source link pins the reviewed commit. Newer default branches and open PRs m
 | booklight | [`3b016a5`](https://github.com/turlamai/booklight/tree/3b016a510fc564fa7017401f3e20d487f553b607) | [macos-host/Sources/RivetHost/ReaderModel.swift:346](https://github.com/turlamai/booklight/blob/3b016a510fc564fa7017401f3e20d487f553b607/macos-host/Sources/RivetHost/ReaderModel.swift#L346) |
 | fulcrum | [`bdc5ca6`](https://github.com/turlamai/fulcrum/tree/bdc5ca68b4611840a48bb6f666fef92ea8f0228b) | [docs/cross-platform-interaction.md:7](https://github.com/turlamai/fulcrum/blob/bdc5ca68b4611840a48bb6f666fef92ea8f0228b/docs/cross-platform-interaction.md#L7) |
 | podlens | [`670d265`](https://github.com/turlamai/podlens/tree/670d2659d179036bc1aa47e6ddd4751621ee9976) | [docs/DESIGN-ROADMAP.md:55](https://github.com/turlamai/podlens/blob/670d2659d179036bc1aa47e6ddd4751621ee9976/docs/DESIGN-ROADMAP.md#L55) |
-| regexmate | [`6b15629`](https://github.com/turlamai/regexmate/tree/6b15629e0a4a08c1254a187e2c74bf3124aaa3b4) | [macos-host/Sources/RivetHost/ContentView.swift:127](https://github.com/turlamai/regexmate/blob/6b15629e0a4a08c1254a187e2c74bf3124aaa3b4/macos-host/Sources/RivetHost/ContentView.swift#L127) |
 | gptp-studio | [`ba499fd`](https://github.com/turlamai/gptp-studio/tree/ba499fd55029d91ccbfbb5b2a7cc8941964fb9d5) | [docs/ux-acceptance.md:3](https://github.com/turlamai/gptp-studio/blob/ba499fd55029d91ccbfbb5b2a7cc8941964fb9d5/docs/ux-acceptance.md#L3) |
 | publy | [`01143ce`](https://github.com/turlamai/publy/tree/01143ce5740b8c2c08503c8161e7a2c307e5e324) | [docs/design.md:3](https://github.com/turlamai/publy/blob/01143ce5740b8c2c08503c8161e7a2c307e5e324/docs/design.md#L3) |
 | syncpilot | [`ec72a25`](https://github.com/turlamai/syncpilot/tree/ec72a251b1650fd37839de4e5577d55d2cb9ded8) | [linux/src/main.cpp:459](https://github.com/turlamai/syncpilot/blob/ec72a251b1650fd37839de4e5577d55d2cb9ded8/linux/src/main.cpp#L459) |

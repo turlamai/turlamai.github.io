@@ -20,17 +20,12 @@ only per the internal-docs exemption).
   `racket/` (rivet.rktd backend paths, scripts, CI, hosts, docs updated;
   `app/` keeps shell meaning). threadly got package identity (`racket/info.rkt`),
   schema, acceptance manifest, `docs/reader-design.md` move.
-- autarx, booklight, gptp-studio, movebit, regexmate, syncpilot, taskly,
+- autarx, booklight, gptp-studio, movebit, syncpilot, taskly,
   hackdigest, termpilot(n/a): website kits moved `docs/` → `site/`; Pages
   deployments switched to the workflow build type with `pages.yml`
-  (legacy `main:/docs` cannot serve `site/`). regexmate needed a follow-up
-  commit to finish this; its repository was later deleted by owner decision
-  (2026-11-25).
+  (legacy `main:/docs` cannot serve `site/`).
 - movebit: `Assets/` → `assets/`, `integration-tests/` folded, `packaging/`
   folded into `linux/`.
-- regexmate: engine grouped under `racket/` (core → racket/core,
-  output → racket/output-format, server, root entry modules); committed
-  generated Kotlin annotated via `.rivet/generated/README.md`.
 - gptp-studio: `engine/`+`capture/`+`data/`+`proto/`+`support/` folded under
   `racket/`.
 - icon_512.png → icon-512.png everywhere (flashpilot, taskly ×2,

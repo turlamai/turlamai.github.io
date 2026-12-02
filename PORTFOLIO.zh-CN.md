@@ -2,7 +2,7 @@
 
 [English](PORTFOLIO.md) · **简体中文**
 
-**决策版本：2026-11-25-regexmate-delist。** 修订 2026-11-23-payback-delist 决策（该决策已将 Payback 移出产品组合）：维护者决定（2026-11-25）将 RegexMate 下架并删除其仓库——该项目不符合产品组合的目标。MoveBit 保留商业化及收窄后的 macOS + Windows 范围；Taskly、Booklight、PodLens 由 rivet 线改为 glaze 线；Fulcrum 保持 quality-first，定位三平台旗舰。
+**决策版本：2026-11-25-portfolio-revision。** 修订 2026-11-23-payback-delist 决策：MoveBit 保留商业化及收窄后的 macOS + Windows 范围；Taskly、Booklight、PodLens 由 rivet 线改为 glaze 线；Fulcrum 保持 quality-first，定位三平台旗舰。
 
 **决策版本：2026-12-02-pitboard-paid-journal。** 修订当前规则：Pitboard 由社区免费工具组移入出版发行组，重新分类为托管付费周刊（¥199/年、单 SKU、支付宝 Vibe Pay 网页一次性收款、手动续订）。授权依据为 pitboard 仓库的 [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md) 决策（取代其 2026-10 免费阅读授权）；上线门禁以该仓 ROADMAP 为准。
 

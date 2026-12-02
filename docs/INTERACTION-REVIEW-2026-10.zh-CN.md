@@ -6,8 +6,6 @@
 
 > 状态备注（2026-11-23）：Payback 已经维护者决定下架并删除仓库。下文相关表格与代码锚点仅作历史审查证据保留，不再据此派发新工作。
 >
-> 状态备注（2026-11-25）：RegexMate 已经维护者决定下架并删除仓库。下文相关表格与代码锚点仅作历史审查证据保留，不再据此派发新工作。
-
 ## 证据与边界
 
 25 个仓库均按默认分支固定 commit 导出到独立目录，核对产品定位、设计/验收文档与代表性的原生/共享 Web 交互源码，形成 63 个已核对行号的证据锚点；不是逐行审核全部源码。已检查既有开放 issue/PR，保留活动作者和原队列。
@@ -40,7 +38,6 @@ P1 应先于相关功能扩张或公开就绪承诺，P2 是有界维护/开发�
 | Booklight | 书架与阅读结构保留；批注保存失败不能被“已操作成功”的界面掩盖。 | P1 | [#20](https://github.com/turlamai/booklight/issues/20) |
 | Fulcrum | 启动器方向合理，继续收敛现有交互契约，暂停外围能力扩张。 | P1 | [#36](https://github.com/turlamai/fulcrum/issues/36) |
 | PodLens | 听懂一集的定位正确；需摆脱永久三栏和拥挤播放器，补逐句跳播的键盘语义。 | P1 | [#14](https://github.com/turlamai/podlens/issues/14) |
-| RegexMate | 正则输入与结果的结构合理，但匹配结果的可操作性在三端不一致。 | P1 | [#5](https://github.com/turlamai/regexmate/issues/5) |
 | gPTP Studio | 专业工具方向成立，但现有验收仍指向旧界面，不能据此宣布新版 GTK 体验完成。 | P1 | [#40](https://github.com/turlamai/gptp-studio/issues/40) |
 | Publy | 保留写作现场的预览与草稿投递；旧设计和路线中的群发、商店与开卖指令需要收敛。 | P1 | [#7](https://github.com/turlamai/publy/issues/7) |
 | SyncPilot | 两态启动/官方 Web UI 的边界合理；优先补失效时可理解的恢复入口。 | P2 | [#10](https://github.com/turlamai/syncpilot/issues/10) |
@@ -66,7 +63,7 @@ P1 应先于相关功能扩张或公开就绪承诺，P2 是有界维护/开发�
 - [publy 文档 PR](https://github.com/turlamai/publy/pull/9)：已提出的修正，运行缺陷与验收仍未完成。
 - [gptp-studio 文档 PR](https://github.com/turlamai/gptp-studio/pull/41)：已提出的修正，运行缺陷与验收仍未完成。
 
-本轮的实质审查形成 9 条新 UX issue、14 条既有 issue 补充；另在 8 个产品原交接 issue 中链接新任务。RegexMate 原授权问题已关闭，没有为交互工作重开，由本矩阵路由新的 issue。不能因设计文档合并而关闭运行缺陷；现有会话需在下一切片刷新，链接不代表已阅读或已完成。
+本轮的实质审查形成 9 条新 UX issue、14 条既有 issue 补充；另在 8 个产品原交接 issue 中链接新任务。不能因设计文档合并而关闭运行缺陷；现有会话需在下一切片刷新，链接不代表已阅读或已完成。
 
 ## 源码快照与证据
 
@@ -84,7 +81,6 @@ P1 应先于相关功能扩张或公开就绪承诺，P2 是有界维护/开发�
 | booklight | [`3b016a5`](https://github.com/turlamai/booklight/tree/3b016a510fc564fa7017401f3e20d487f553b607) | [macos-host/Sources/RivetHost/ReaderModel.swift:346](https://github.com/turlamai/booklight/blob/3b016a510fc564fa7017401f3e20d487f553b607/macos-host/Sources/RivetHost/ReaderModel.swift#L346) |
 | fulcrum | [`bdc5ca6`](https://github.com/turlamai/fulcrum/tree/bdc5ca68b4611840a48bb6f666fef92ea8f0228b) | [docs/cross-platform-interaction.md:7](https://github.com/turlamai/fulcrum/blob/bdc5ca68b4611840a48bb6f666fef92ea8f0228b/docs/cross-platform-interaction.md#L7) |
 | podlens | [`670d265`](https://github.com/turlamai/podlens/tree/670d2659d179036bc1aa47e6ddd4751621ee9976) | [docs/DESIGN-ROADMAP.md:55](https://github.com/turlamai/podlens/blob/670d2659d179036bc1aa47e6ddd4751621ee9976/docs/DESIGN-ROADMAP.md#L55) |
-| regexmate | [`6b15629`](https://github.com/turlamai/regexmate/tree/6b15629e0a4a08c1254a187e2c74bf3124aaa3b4) | [macos-host/Sources/RivetHost/ContentView.swift:127](https://github.com/turlamai/regexmate/blob/6b15629e0a4a08c1254a187e2c74bf3124aaa3b4/macos-host/Sources/RivetHost/ContentView.swift#L127) |
 | gptp-studio | [`ba499fd`](https://github.com/turlamai/gptp-studio/tree/ba499fd55029d91ccbfbb5b2a7cc8941964fb9d5) | [docs/ux-acceptance.md:3](https://github.com/turlamai/gptp-studio/blob/ba499fd55029d91ccbfbb5b2a7cc8941964fb9d5/docs/ux-acceptance.md#L3) |
 | publy | [`01143ce`](https://github.com/turlamai/publy/tree/01143ce5740b8c2c08503c8161e7a2c307e5e324) | [docs/design.md:3](https://github.com/turlamai/publy/blob/01143ce5740b8c2c08503c8161e7a2c307e5e324/docs/design.md#L3) |
 | syncpilot | [`ec72a25`](https://github.com/turlamai/syncpilot/tree/ec72a251b1650fd37839de4e5577d55d2cb9ded8) | [linux/src/main.cpp:459](https://github.com/turlamai/syncpilot/blob/ec72a251b1650fd37839de4e5577d55d2cb9ded8/linux/src/main.cpp#L459) |

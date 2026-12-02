@@ -2,7 +2,7 @@
 
 **English** · [简体中文](PORTFOLIO.zh-CN.md)
 
-**Decision revision: 2026-11-25-regexmate-delist.** Amends the 2026-11-23-payback-delist decision (which had removed Payback from the portfolio): RegexMate is delisted and its repository deleted by owner decision (2026-11-25) — the project does not fit the portfolio's goals. MoveBit stays in commercialization with its narrowed macOS + Windows scope; Taskly, Booklight and PodLens re-line from rivet to glaze; Fulcrum stays quality-first as the three-platform flagship.
+**Decision revision: 2026-11-25-portfolio-revision.** Amends the 2026-11-23-payback-delist decision: MoveBit stays in commercialization with its narrowed macOS + Windows scope; Taskly, Booklight and PodLens re-line from rivet to glaze; Fulcrum stays quality-first as the three-platform flagship.
 
 **Decision revision: 2026-12-02-pitboard-paid-journal.** Amends the current rule: Pitboard moves from the free community tools group to Publishing as a hosted paid weekly journal (¥199/year, single SKU, one-time Alipay Vibe Pay web collection, manual renewal). Authorized by the repo's [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md) decision, which supersedes its 2026-10 free-reading authorization; the repo's ROADMAP owns the launch gates.
 
