@@ -4,16 +4,19 @@
 
 **Decision revision: 2026-11-25-regexmate-delist.** Amends the 2026-11-23-payback-delist decision (which had removed Payback from the portfolio): RegexMate is delisted and its repository deleted by owner decision (2026-11-25) — the project does not fit the portfolio's goals. MoveBit stays in commercialization with its narrowed macOS + Windows scope; Taskly, Booklight and PodLens re-line from rivet to glaze; Fulcrum stays quality-first as the three-platform flagship.
 
+**Decision revision: 2026-12-02-pitboard-paid-journal.** Amends the current rule: Pitboard moves from the free community tools group to Publishing as a hosted paid weekly journal (¥199/year, single SKU, one-time Alipay Vibe Pay web collection, manual renewal). Authorized by the repo's [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md) decision, which supersedes its 2026-10 free-reading authorization; the repo's ROADMAP owns the launch gates.
+
 ## Current rule
 
-**Publy and MoveBit are the only products with active commercialization workstreams** (2026-11-23). Each validates a distinct commercial path, and none ships a purchase flow until its own PRICING decision lands:
+**Publy, MoveBit and Pitboard are the products with active commercialization workstreams** (Pitboard added 2026-12-02). Each validates a distinct commercial path; Publy and MoveBit ship no purchase flow until their own PRICING decisions land, while Pitboard's offer is already authorized by its repo decision:
 
 - **Publy** — hosted publishing service; its pricing gates are already defined.
 - **MoveBit** — desktop commercial product; validates the macOS desktop payment flow first.
+- **Pitboard** — hosted paid weekly journal; ¥199/year, single SKU, one-time Alipay Vibe Pay web collection with manual renewal (repo decision [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md)).
 
 Every other product is in quality-first development: no purchase prompts, checkout, trial expiry, paid feature restrictions, subscriptions, monetization tasks or app-level Permit/Commerce integrations. Do not plan a future paid tier as part of a current feature or release task. Improve a real user journey and verify installation, recovery, privacy and accessibility first.
 
-This is **not** a promise that every future edition will be free forever. Any future monetization beyond Publy and MoveBit needs a new explicit owner decision after the product is useful and tested. No previous target price or entitlement policy remains approved. Do not present historical prices as offers.
+This is **not** a promise that every future edition will be free forever. Any future monetization beyond Publy, MoveBit and Pitboard needs a new explicit owner decision after the product is useful and tested. No previous target price or entitlement policy remains approved. Do not present historical prices as offers.
 
 **Legal boundary:** This decision does not retroactively change any repository's `LICENSE`, BUSL terms or previously granted source rights. Update-signing, release authenticity, publisher accounts and user-provided AI API keys are security/distribution concerns, not commercial entitlements. Do not remove those safeguards.
 
@@ -24,8 +27,8 @@ This is **not** a promise that every future edition will be free forever. Any fu
 | Everyday tools | Taskly, Fulcrum, MoveBit, Keyward, TermPilot, Layerly | Product polish and verified desktop workflows; MoveBit is entering commercialization with a narrowed platform scope — see the shipped changes below |
 | Reading | Booklight, PodLens, HackDigest | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans |
 | Automotive | Autarx, FlashPilot, gPTP Studio, Bitsmith | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
-| Community and free tools | Threadly, SyncPilot, Pitboard | Free community tools, accurately labeled; no paywalls |
-| Publishing | **Publy** | The only active commercial exception; preserve its current pricing/hosted service gates and open work |
+| Community and free tools | Threadly, SyncPilot | Free community tools, accurately labeled; no paywalls |
+| Publishing | **Publy**, **Pitboard** | Active commercial exceptions: Publy under its PRICING decision's gates and open work; Pitboard as the paid automotive weekly journal under repo decision `2026-12-paid-journal-1` |
 | Content | Racket Programming | Publication and attribution, not products to paywall |
 
 Bitsmith and Layerly are **early-stage products in direct development**, not verified packaged installers. Never use a "Download" CTA for a product without a real tested artifact. Each product owns its accurate maturity, platform, privacy, feedback and release details; the portal is an index, not runtime acceptance evidence.
@@ -41,7 +44,7 @@ InkVault (formerly Yinwang Blog Archive) is retired from the active portfolio by
 
 ## Shared libraries
 
-Rivet, Glaze, Keel and protocol/tool libraries remain infrastructure. Permit and Commerce remain valid general-purpose libraries and may support Publy; halt product-family licensing rollouts to other apps. Preserve the libraries' licenses, security fixtures, cryptographic verification and compatibility tests. Do not delete legitimate Publy dependencies or confuse source licensing with commercial access gates.
+Rivet, Glaze, Keel and protocol/tool libraries remain infrastructure. Permit and Commerce remain valid general-purpose libraries and may support Publy and Pitboard; halt product-family licensing rollouts to other apps. Preserve the libraries' licenses, security fixtures, cryptographic verification and compatibility tests. Do not delete legitimate Publy dependencies or confuse source licensing with commercial access gates.
 
 ## Delivery gates across all products
 
@@ -55,9 +58,9 @@ See the [product delivery standard](docs/PRODUCT-STANDARD.md), [public presentat
 
 ## How to apply this decision
 
-- Close monetization-only issues on non-commercial products (anything outside Publy, MoveBit) as **not planned**, leaving the issue history auditable.
+- Close monetization-only issues on non-commercial products (anything outside Publy, MoveBit, Pitboard) as **not planned**, leaving the issue history auditable.
 - Rescope mixed quality/monetization issues to the quality work instead of discarding valuable engineering tasks.
-- Remove stale customer-facing pricing and purchase copy in non-commercial READMEs and sites (anything outside Publy, MoveBit). Do not claim a paid tier is about to launch.
+- Remove stale customer-facing pricing and purchase copy in non-commercial READMEs and sites (anything outside Publy, MoveBit, Pitboard). Do not claim a paid tier is about to launch.
 - Do not delete security signing, existing source license conditions, or the shared libraries Publy uses.
 - Keep Publy billing and commercial readiness under [Publy's own decision](https://github.com/turlamai/publy/blob/main/PRICING.md).
 

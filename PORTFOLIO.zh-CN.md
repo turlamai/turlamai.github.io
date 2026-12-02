@@ -4,16 +4,19 @@
 
 **决策版本：2026-11-25-regexmate-delist。** 修订 2026-11-23-payback-delist 决策（该决策已将 Payback 移出产品组合）：维护者决定（2026-11-25）将 RegexMate 下架并删除其仓库——该项目不符合产品组合的目标。MoveBit 保留商业化及收窄后的 macOS + Windows 范围；Taskly、Booklight、PodLens 由 rivet 线改为 glaze 线；Fulcrum 保持 quality-first，定位三平台旗舰。
 
+**决策版本：2026-12-02-pitboard-paid-journal。** 修订当前规则：Pitboard 由社区免费工具组移入出版发行组，重新分类为托管付费周刊（¥199/年、单 SKU、支付宝 Vibe Pay 网页一次性收款、手动续订）。授权依据为 pitboard 仓库的 [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md) 决策（取代其 2026-10 免费阅读授权）；上线门禁以该仓 ROADMAP 为准。
+
 ## 当前规则
 
-**只有 Publy 与 MoveBit 保留商业化开发计划**（2026-11-23）。两者各自验证一条商业路径，且在各自的收费决策落地前均不上购买入口：
+**Publy、MoveBit、Pitboard 保留商业化开发计划**（Pitboard 于 2026-12-02 加入）。三者各自验证一条商业路径；Publy 与 MoveBit 在各自收费决策落地前不上购买入口，Pitboard 的定价已由其仓库决策授权：
 
 - **Publy** —— 托管发布服务，收费门禁已有定义。
 - **MoveBit** —— 桌面商业产品，先跑通 macOS 桌面付费流程。
+- **Pitboard** —— 托管付费周刊，¥199/年、单 SKU、支付宝 Vibe Pay 网页一次性收款 + 手动续订（仓库决策 [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md)）。
 
 其余产品均处于“质量与交付优先”的开发阶段：不做购买入口、结账、试用到期限制、收费功能隔离、订阅计划或产品级 Permit/Commerce 集成；也不再把未来 Pro 作为当前功能或发布任务。先把可用性、安装更新、数据恢复、隐私和可访问性做好。
 
-这**不表示承诺所有未来版本永久免费**。Publy、MoveBit 之外任何产品若未来要收费，必须在确实可用、经过验证之后，由维护者重新明确决定。旧目标价格、权益模型和收费任务均不再生效，不得向用户展示历史目标价格。
+这**不表示承诺所有未来版本永久免费**。Publy、MoveBit、Pitboard 之外任何产品若未来要收费，必须在确实可用、经过验证之后，由维护者重新明确决定。旧目标价格、权益模型和收费任务均不再生效，不得向用户展示历史目标价格。
 
 **法律边界：** 本决策不自动更改任何仓库的 `LICENSE` 或 BUSL 条款，也不撤回已授予的源码权利。更新签名、发行认证、发布者身份、自带模型密钥属于安全与发行范畴，不等同于商业权益，不得误删安全机制。
 
@@ -24,8 +27,8 @@
 | 日常工具 | Taskly、Fulcrum、MoveBit、Keyward、TermPilot、Layerly | 完成桌面交互、恢复与真实用户流程；MoveBit 正进入商业化且平台范围收窄，见下方「已发布的变更」 |
 | 阅读学习 | Booklight、PodLens、HackDigest | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro |
 | 汽车工程 | Autarx、FlashPilot、gPTP Studio、Bitsmith | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
-| 社区与免费工具 | Threadly、SyncPilot、Pitboard | 免费社区工具，真实标注状态，不设付费门禁 |
-| 公众号发布 | **Publy** | 唯一商业化例外，保留其收费与托管交付门禁和事项 |
+| 社区与免费工具 | Threadly、SyncPilot | 免费社区工具，真实标注状态，不设付费门禁 |
+| 出版发行 | **Publy**、**Pitboard** | 商业化例外：Publy 以其收费决策门禁与事项为准；Pitboard 为付费汽车行业周刊，以仓库决策 `2026-12-paid-journal-1` 为准 |
 | 内容网站 | Racket 程序设计 | 聚焦内容、来源和维护，不将内容收费隔离 |
 
 Bitsmith 和 Layerly 是**早期直接开发的产品**，尚无验证过的安装包，不能把设计稿当成已发布安装包。没有真实可验证发行资产的产品不能挂“立即下载”。各产品仓库负责平台、成熟度、隐私、反馈、发布证据；总主页只负责准确索引。
@@ -39,7 +42,7 @@ Bitsmith 和 Layerly 是**早期直接开发的产品**，尚无验证过的安�
 
 ## 通用基础库
 
-Rivet、Glaze、Keel 与协议库仍是基础设施；Permit、Commerce 保留为可复用开源库，也可服务 Publy，但停止向其他产品铺设商业授权。维护现有开源许可、加密验证、安全测试和兼容性，不得破坏 Publy 所依赖的实际接口。
+Rivet、Glaze、Keel 与协议库仍是基础设施；Permit、Commerce 保留为可复用开源库，也可服务 Publy 与 Pitboard，但停止向其他产品铺设商业授权。维护现有开源许可、加密验证、安全测试和兼容性，不得破坏 Publy 所依赖的实际接口。
 
 ## 全产品交付门禁
 
@@ -53,9 +56,9 @@ Rivet、Glaze、Keel 与协议库仍是基础设施；Permit、Commerce 保留�
 
 ## 落地
 
-- Publy、MoveBit 之外产品的纯商业化 Issue 按 **not planned** 关闭，保留历史审计记录。
+- Publy、MoveBit、Pitboard 之外产品的纯商业化 Issue 按 **not planned** 关闭，保留历史审计记录。
 - 同时含真实产品质量事项的 Issue 改成质量任务，不丢失有效技术工作。
-- 移除 Publy、MoveBit 之外产品 README 和官网中的旧定价、试用、购买、Pro 宣传。
+- 移除 Publy、MoveBit、Pitboard 之外产品 README 和官网中的旧定价、试用、购买、Pro 宣传。
 - 不删除实际的代码签名、源码许可条件或 Publy 依赖的基础库。
 - Publy 商业实施以[自身收费决策](https://github.com/turlamai/publy/blob/main/PRICING.zh-CN.md)为准。
 
