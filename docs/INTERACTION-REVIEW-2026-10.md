@@ -36,7 +36,6 @@ P1 means the issue should precede related feature expansion or public-readiness 
 | Payback | preserve the device draft until asynchronous save succeeds | P1 | [#24](https://github.com/turlamai/payback/issues/24) |
 | HackDigest | make story failures recoverable and primary navigation keyboard accessible | P1 | [#4](https://github.com/turlamai/hackdigest/issues/4) |
 | Threadly | bind topic loading and recovery to the selected thread identity | P1 | [#2](https://github.com/turlamai/threadly/issues/2) |
-| Keyward | make storage and copy consequences visible at the point of action | P1 | [#3](https://github.com/turlamai/keyward/issues/3) |
 | Taskly | reconcile the product contract before adding interaction features | P1 | [#58](https://github.com/turlamai/taskly/issues/58) |
 | Booklight | expose annotation persistence failures and preserve recovery | P1 | [#20](https://github.com/turlamai/booklight/issues/20) |
 | Fulcrum | retain the interaction grammar and qualify compact/native behavior | P1 | [#36](https://github.com/turlamai/fulcrum/issues/36) |
@@ -58,7 +57,7 @@ P1 means the issue should precede related feature expansion or public-readiness 
 ## First implementation slices
 
 1. Preserve active writers. Payback's save-failure/draft case is a focused first fix after its current slice; keep date/currency correctness and legacy-gate removal in their existing owners. Taskly reconciles its current edit/undo contract before adding task taxonomy. Rivet validates the taskboard and one consumer journey.
-2. On resuming paused work, correct MoveBit's strong-mode default/escape and HackDigest's failure/keyboard loop; finish Booklight annotation durability and Keyward secret-copy clarity. Autarx/Threadly need identity-safe details rather than another navigation layer.
+2. On resuming paused work, correct MoveBit's strong-mode default/escape and HackDigest's failure/keyboard loop; finish Booklight annotation durability. Autarx/Threadly need identity-safe details rather than another navigation layer.
 3. FlashPilot desktop remains a labelled validation preview until its first plan workflow and operation boundaries are qualified. gPTP stays Linux-only and preserves real hardware gates. Publy stays draft-first with a separate controlled hosted pilot.
 4. Use at least two real consumers to justify upstream mechanisms. Draft retention and request/selection identity are candidate recipes, not a mandate for a new Rivet form engine, selector language or Glaze workflow framework.
 
@@ -81,7 +80,6 @@ Each source link pins the reviewed commit. Newer default branches and open PRs m
 | payback | [`8eeef0a`](https://github.com/turlamai/payback/tree/8eeef0a2f8a3ed1021d1be603ec3b9982a54071b) | [macos-host/Sources/RivetHost/DeviceForm.swift:320](https://github.com/turlamai/payback/blob/8eeef0a2f8a3ed1021d1be603ec3b9982a54071b/macos-host/Sources/RivetHost/DeviceForm.swift#L320) |
 | hackdigest | [`c5912a5`](https://github.com/turlamai/hackdigest/tree/c5912a5efd774b2891e3ef5d69d44765751850bf) | [apps/desktop/src/components/StoryDetail.tsx:62](https://github.com/turlamai/hackdigest/blob/c5912a5efd774b2891e3ef5d69d44765751850bf/apps/desktop/src/components/StoryDetail.tsx#L62) |
 | threadly | [`c866ccf`](https://github.com/turlamai/threadly/tree/c866ccf490c818a8324a1d832b3d104c605e8375) | [macos-host/Sources/RivetHost/ThreadlyStore.swift:353](https://github.com/turlamai/threadly/blob/c866ccf490c818a8324a1d832b3d104c605e8375/macos-host/Sources/RivetHost/ThreadlyStore.swift#L353) |
-| keyward | [`185637d`](https://github.com/turlamai/keyward/tree/185637d052d6f3544b7d4989f13b93fb3503c706) | [macos-host/Sources/RivetHost/ContentView.swift:63](https://github.com/turlamai/keyward/blob/185637d052d6f3544b7d4989f13b93fb3503c706/macos-host/Sources/RivetHost/ContentView.swift#L63) |
 | taskly | [`bf5b942`](https://github.com/turlamai/taskly/tree/bf5b942cfa95c52860a499c8c2dd7054bcef27a8) | [shared/spec/PRODUCT-SPEC.md:102](https://github.com/turlamai/taskly/blob/bf5b942cfa95c52860a499c8c2dd7054bcef27a8/shared/spec/PRODUCT-SPEC.md#L102) |
 | booklight | [`3b016a5`](https://github.com/turlamai/booklight/tree/3b016a510fc564fa7017401f3e20d487f553b607) | [macos-host/Sources/RivetHost/ReaderModel.swift:346](https://github.com/turlamai/booklight/blob/3b016a510fc564fa7017401f3e20d487f553b607/macos-host/Sources/RivetHost/ReaderModel.swift#L346) |
 | fulcrum | [`bdc5ca6`](https://github.com/turlamai/fulcrum/tree/bdc5ca68b4611840a48bb6f666fef92ea8f0228b) | [docs/cross-platform-interaction.md:7](https://github.com/turlamai/fulcrum/blob/bdc5ca68b4611840a48bb6f666fef92ea8f0228b/docs/cross-platform-interaction.md#L7) |

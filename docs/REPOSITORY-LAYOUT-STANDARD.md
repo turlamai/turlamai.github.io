@@ -64,7 +64,7 @@ rivet.rktd  rivet-schema.json  rivet-acceptance.rktd  VERSION
 ```
 
 - `racket/` is the engine; `app/` is the shell. An engine living inside `app/`
-  is a naming defect (pending: keyward, podlens, threadly).
+  is a naming defect (pending: podlens, threadly).
 - `site/` is the website root; `docs/` holds documents only. Website kits
   inside `docs/` migrate to `site/` (pending: autarx, booklight, gptp-studio,
   movebit, syncpilot, taskly, hackdigest). Until migrated, the

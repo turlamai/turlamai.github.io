@@ -1,6 +1,6 @@
 # 2026-10 产品与架构审查
 
-> 后续状态（2026-10-23）：用户确认产品均在开发且没有实际用户，只有 Rivet / Payback / Taskly 仍活跃。本文件保留初始审查证据；收费角色、价格与执行顺序已由新版 [PORTFOLIO](../PORTFOLIO.md) 及各仓 PRICING 替代。主站分类、停更仓 agent 入口/反馈/路线已落地，HackDigest schema 基线已合并；Keyward 逐钥校验仍以对应 PR 的完整 CI 状态为准。不得把本文历史“未完成”或“已实现”直接当作本次实机验收结果。
+> 后续状态（2026-10-23）：用户确认产品均在开发且没有实际用户，只有 Rivet / Payback / Taskly 仍活跃。本文件保留初始审查证据；收费角色、价格与执行顺序已由新版 [PORTFOLIO](../PORTFOLIO.md) 及各仓 PRICING 替代。主站分类、停更仓 agent 入口/反馈/路线已落地，HackDigest schema 基线已合并；不得把本文历史“未完成”或“已实现”直接当作本次实机验收结果。
 
 审查日期：2026-10-23（Asia/Shanghai）。这是规划与证据索引，不是运行验收报告。
 本轮检查主站的全部公开产品/内容入口、五个基础库、可访问的默认分支文档与主页源码、
@@ -70,7 +70,6 @@ Booklight #17/#19，以及 Fulcrum 的交互/发布与功能切片。开放 PR �
 | podlens | P1 | README与app/core/config.rkt明确将api-key存本地JSON；现有#11/#12补Linux功能和试听，不能重写活动共享层。平台图仍只有macOS/Windows，当前有Linux宿主。 | [审查 issue](https://github.com/turlamai/podlens/issues/13) |
 | payback | P0 | PRICING仍规划桌面10设备限制/付费导出/全平台包与早鸟，site/index.html也预告桌面Pro；与PORTFOLIO的MIT桌面永久免费相冲突。#17/#18/#19正在统一同步与三端布局。 | [审查 issue](https://github.com/turlamai/payback/issues/20) |
 | booklight | P1 | README把三端阅读/主题/批注统称完成，#17/#19仍在做PDF night/EPUB annotations；必须区分main功能与已发布包。reader有数据/编辑风险，不宜直接扩手机端。 | [审查 issue](https://github.com/turlamai/booklight/issues/20) |
-| keyward | P1 | #1/#2分别记录多私钥只校验首项及缺少用途说明；README宣称Deep check较宽。快照0.2.0有hash sidecars但无update manifest，且没有rivet-acceptance契约。 | [审查 issue](https://github.com/turlamai/keyward/issues/3) |
 | pitboard | P2 | PORTFOLIO把产品列为保活，docs/ROADMAP仍有实体扩张、读者BYOK、移动端等长队列。内容站的基线应是稳定出刊、来源透明和更正，非桌面安装器。 | [审查 issue](https://github.com/turlamai/pitboard/issues/1) |
 | yinwang-archive | P2 | 这是内容归档项目，不应用桌面更新/收费基线；最新master与gh-pages分支均需保留其部署用途。 | [审查 issue](https://github.com/turlamai/yinwang-archive/issues/5) |
 | racket-programming | P2 | 在线书属于免费社区内容，需用示例可运行、导航和勘误作为交付标准。代码书不应继承桌面产品的移动/许可队列。 | [审查 issue](https://github.com/turlamai/racket-programming/issues/8) |
@@ -148,7 +147,6 @@ cancelled 与 skipped 均未当作通过。执行前重新检查当前状态。
 | booklight | main | [06e0331](https://github.com/turlamai/booklight/tree/06e033192be4bbce3ad6e4781291c372af728a6d) | v0.7.0 |
 | keepsake | — | 用户确认已删除 | 退出当前组合 |
 | moonbeam | — | 用户确认已删除 | 退出当前组合 |
-| keyward | main | [24ce217](https://github.com/turlamai/keyward/tree/24ce2178449d9ac06ad067f57b8ee360ce33b6cd) | v0.2.0 |
 | pitboard | main | [e9eb0e4](https://github.com/turlamai/pitboard/tree/e9eb0e4f3d8a8c00de2c8540c1dbdc8e7f7f0aa9) | 无可核验发布 |
 | yinwang-archive | master | [06b9ed9](https://github.com/turlamai/yinwang-archive/tree/06b9ed9eb0cf7ad6717f1f7df6598cb2f110593d) | 无可核验发布 |
 | racket-programming | master | [16d0781](https://github.com/turlamai/racket-programming/tree/16d078146a649e4c2d1375debdfce764db9534c4) | 无可核验发布 |

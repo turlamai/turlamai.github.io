@@ -8,7 +8,7 @@ import { join } from "node:path";
 const sites = [
   "taskly", "booklight", "fulcrum", "movebit", "publy", "podlens",
   "autarx", "flashpilot", "gptp-studio", "rivet", "glaze", "syncpilot",
-  "hackdigest", "keyward", "threadly"
+  "hackdigest", "threadly"
 ];
 const selection = (process.env.AUDIT_SITE || "").trim();
 if (selection && !sites.includes(selection)) {

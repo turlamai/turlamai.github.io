@@ -16,10 +16,9 @@ only per the internal-docs exemption).
   someip: `(define name)` added; someip `test-omit-paths` + commerce
   `source-omit-files '("deploy")'` + keel `source-omit-files '("site")'`;
   sonar pins `switchboard #:version "0.1"`.
-- keyward, podlens, threadly: engine moved from `app/` to
+- podlens, threadly: engine moved from `app/` to
   `racket/` (rivet.rktd backend paths, scripts, CI, hosts, docs updated;
-  `app/` keeps shell meaning). keyward acceptance manifest added (honest
-  two-suite list); threadly got package identity (`racket/info.rkt`),
+  `app/` keeps shell meaning). threadly got package identity (`racket/info.rkt`),
   schema, acceptance manifest, `docs/reader-design.md` move.
 - autarx, booklight, gptp-studio, movebit, regexmate, syncpilot, taskly,
   hackdigest, termpilot(n/a): website kits moved `docs/` → `site/`; Pages
@@ -34,7 +33,7 @@ only per the internal-docs exemption).
   generated Kotlin annotated via `.rivet/generated/README.md`.
 - gptp-studio: `engine/`+`capture/`+`data/`+`proto/`+`support/` folded under
   `racket/`.
-- icon_512.png → icon-512.png everywhere (flashpilot, keyward, taskly ×2,
+- icon_512.png → icon-512.png everywhere (flashpilot, taskly ×2,
   threadly, autarx, movebit, syncpilot app-icon → assets/).
 - yinwang-archive: 51 crawl-residue space filenames → `<slug>-NN`, 6
   underscore files → kebab, `src/` → `assets/` (12 reference updates),

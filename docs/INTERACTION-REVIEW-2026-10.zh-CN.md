@@ -36,7 +36,6 @@ P1 应先于相关功能扩张或公开就绪承诺，P2 是有界维护/开发�
 | Payback | 主界面方向保留；先修保存失败丢草稿与错误归属。 | P1 | [#24](https://github.com/turlamai/payback/issues/24) |
 | HackDigest | 阅读结构可保留；详情失败会困在加载态，主要导航存在鼠标专用入口。 | P1 | [#4](https://github.com/turlamai/hackdigest/issues/4) |
 | Threadly | 保留论坛阅读器结构；补主题切换时的内容身份、加载状态与失败恢复。 | P1 | [#2](https://github.com/turlamai/threadly/issues/2) |
-| Keyward | 密钥工具必须先讲清明文保管、每项用途与复制后果，视觉整齐不能替代安全。 | P1 | [#3](https://github.com/turlamai/keyward/issues/3) |
 | Taskly | 保留清单/快速录入骨架；先清理互相冲突的编辑、撤销和同步约束。 | P1 | [#58](https://github.com/turlamai/taskly/issues/58) |
 | Booklight | 书架与阅读结构保留；批注保存失败不能被“已操作成功”的界面掩盖。 | P1 | [#20](https://github.com/turlamai/booklight/issues/20) |
 | Fulcrum | 启动器方向合理，继续收敛现有交互契约，暂停外围能力扩张。 | P1 | [#36](https://github.com/turlamai/fulcrum/issues/36) |
@@ -58,7 +57,7 @@ P1 应先于相关功能扩张或公开就绪承诺，P2 是有界维护/开发�
 ## 实施顺序
 
 1. 保留活动作者。Payback 在当前切片释放后，先修保存失败的草稿保留；日期/币种正确性、旧门禁移除仍沿原归属。Taskly 先统一编辑/撤销契约，再扩任务分类。Rivet 用 taskboard 和一个真实产品验证交付旅程。
-2. 停工产品恢复时，优先修 MoveBit 的强制模式默认/退出、HackDigest 的失败恢复与键盘闭环，完成 Booklight 批注可靠性、Keyward 密钥复制解释。Autarx/Threadly 先保证异步详情不串对象，再谈更多导航层。
+2. 停工产品恢复时，优先修 MoveBit 的强制模式默认/退出、HackDigest 的失败恢复与键盘闭环，完成 Booklight 批注可靠性。Autarx/Threadly 先保证异步详情不串对象，再谈更多导航层。
 3. FlashPilot 桌面在首个计划流程和操作边界验证前保持明确的验证预览；gPTP 保持 Linux-only 与真实硬件门禁；Publy 保持草稿优先，托管另走受控试点。
 4. 至少两个真实消费者证明需要后才上收共用机制。草稿保留、请求/选择身份是候选 recipe，不预先引入 Rivet 表单引擎、selector 语言或 Glaze 工作流框架。
 
@@ -81,7 +80,6 @@ P1 应先于相关功能扩张或公开就绪承诺，P2 是有界维护/开发�
 | payback | [`8eeef0a`](https://github.com/turlamai/payback/tree/8eeef0a2f8a3ed1021d1be603ec3b9982a54071b) | [macos-host/Sources/RivetHost/DeviceForm.swift:320](https://github.com/turlamai/payback/blob/8eeef0a2f8a3ed1021d1be603ec3b9982a54071b/macos-host/Sources/RivetHost/DeviceForm.swift#L320) |
 | hackdigest | [`c5912a5`](https://github.com/turlamai/hackdigest/tree/c5912a5efd774b2891e3ef5d69d44765751850bf) | [apps/desktop/src/components/StoryDetail.tsx:62](https://github.com/turlamai/hackdigest/blob/c5912a5efd774b2891e3ef5d69d44765751850bf/apps/desktop/src/components/StoryDetail.tsx#L62) |
 | threadly | [`c866ccf`](https://github.com/turlamai/threadly/tree/c866ccf490c818a8324a1d832b3d104c605e8375) | [macos-host/Sources/RivetHost/ThreadlyStore.swift:353](https://github.com/turlamai/threadly/blob/c866ccf490c818a8324a1d832b3d104c605e8375/macos-host/Sources/RivetHost/ThreadlyStore.swift#L353) |
-| keyward | [`185637d`](https://github.com/turlamai/keyward/tree/185637d052d6f3544b7d4989f13b93fb3503c706) | [macos-host/Sources/RivetHost/ContentView.swift:63](https://github.com/turlamai/keyward/blob/185637d052d6f3544b7d4989f13b93fb3503c706/macos-host/Sources/RivetHost/ContentView.swift#L63) |
 | taskly | [`bf5b942`](https://github.com/turlamai/taskly/tree/bf5b942cfa95c52860a499c8c2dd7054bcef27a8) | [shared/spec/PRODUCT-SPEC.md:102](https://github.com/turlamai/taskly/blob/bf5b942cfa95c52860a499c8c2dd7054bcef27a8/shared/spec/PRODUCT-SPEC.md#L102) |
 | booklight | [`3b016a5`](https://github.com/turlamai/booklight/tree/3b016a510fc564fa7017401f3e20d487f553b607) | [macos-host/Sources/RivetHost/ReaderModel.swift:346](https://github.com/turlamai/booklight/blob/3b016a510fc564fa7017401f3e20d487f553b607/macos-host/Sources/RivetHost/ReaderModel.swift#L346) |
 | fulcrum | [`bdc5ca6`](https://github.com/turlamai/fulcrum/tree/bdc5ca68b4611840a48bb6f666fef92ea8f0228b) | [docs/cross-platform-interaction.md:7](https://github.com/turlamai/fulcrum/blob/bdc5ca68b4611840a48bb6f666fef92ea8f0228b/docs/cross-platform-interaction.md#L7) |

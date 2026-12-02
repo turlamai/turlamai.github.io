@@ -22,7 +22,6 @@
 | [Publy](https://publy.jrtx.site/) | 将 Markdown 转为微信公众号文章草稿与图片卡片，提供本地预览和自托管投递服务。 |
 | [PodLens](https://podlens.jrtx.site/) | 收听播客，并可用自己的模型密钥生成逐句转写、翻译和总结。 |
 | [MoveBit](https://movebit.jrtx.site/) | 配置工作休息与喝水提醒，并查看本地活动历史。 |
-| [Keyward](https://keyward.jrtx.site/) | 在本地密钥库中整理和检查桌面软件发布签名密钥。 |
 | [Threadly](https://threadly.jrtx.site/) | 在原生桌面窗口中阅读和搜索 Racket 社区论坛。 |
 | [SyncPilot](https://syncpilot.jrtx.site/) | 在 Linux 桌面窗口中管理官方 Resilio Sync 守护进程。 |
 | [Bitsmith](https://bitsmith.jrtx.site/) | HEX、S19、BIN 固件镜像解析/编辑原型，尚无正式安装包。 |

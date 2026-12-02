@@ -45,7 +45,7 @@ linux/ windows/ macos-host/ flatpak/   # 平台腿，支持的每个平台一个
 rivet.rktd  rivet-schema.json  rivet-acceptance.rktd  VERSION
 ```
 
-- `racket/` 是引擎，`app/` 是壳。引擎住进 `app/` 属命名缺陷（待办：keyward、podlens、threadly）。
+- `racket/` 是引擎，`app/` 是壳。引擎住进 `app/` 属命名缺陷（待办：podlens、threadly）。
 - `site/` 是官网根；`docs/` 只放文档。塞在 `docs/` 里的官网 kit 迁到 `site/`（待办：autarx、booklight、gptp-studio、movebit、syncpilot、taskly、hackdigest）。迁移完成前 site-kit 的路径回退保其可用。
 - Linux-only 产品可省略 `macos-host/` 与 `windows/`，其本地生成物残渣保持 gitignore（syncpilot 先例）。
 - 根级清单：`rivet.rktd` 与 `VERSION` 必备。`rivet-schema.json` 默认入库，除非仓库声明它是 `raco rivet build` 重新生成的构建产物（autarx 先例）。有了验收场景后 `rivet-acceptance.rktd` 必备——绝不入库一份宣称了未运行场景的验收文件。

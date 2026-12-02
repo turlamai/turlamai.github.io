@@ -22,7 +22,6 @@ Most applications remain development previews. Each page and paired user guide d
 | [Publy](https://publy.jrtx.site/) | Turn Markdown into WeChat article drafts and image-post cards, with local preview and a self-hosted delivery server. |
 | [PodLens](https://podlens.jrtx.site/) | Listen to podcasts and optionally create sentence-aligned transcripts, translations and summaries with your own model key. |
 | [MoveBit](https://movebit.jrtx.site/) | Configure work-break and water reminders with local activity history. |
-| [Keyward](https://keyward.jrtx.site/) | Organize and check desktop release-signing keys in a local vault. |
 | [TermPilot](https://termpilot.jrtx.site/) | Connect to hosts over SSH in a real terminal, with an AI assistant that drafts commands and explains output using your own model key. |
 | [Threadly](https://threadly.jrtx.site/) | Read and search the Racket community forum in a native desktop window. |
 | [SyncPilot](https://syncpilot.jrtx.site/) | Manage the official Resilio Sync daemon from a Linux desktop window. |
