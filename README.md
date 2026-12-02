@@ -26,6 +26,7 @@ Most applications remain development previews. Each page and paired user guide d
 | [Threadly](https://threadly.jrtx.site/) | Read and search the Racket community forum in a native desktop window. |
 | [SyncPilot](https://syncpilot.jrtx.site/) | Manage the official Resilio Sync daemon from a Linux desktop window. |
 | [Bitsmith](https://bitsmith.jrtx.site/) | Prototype workbench for inspecting and safely editing HEX, S19 and BIN firmware images; no production installer. |
+| [FileBoundary](https://github.com/turlamai/fileboundary) | Internal Windows tooling for file-encryption resilience: inventory, verified offline recovery and adversarial research; owner-use only. |
 
 [About and privacy](docs/ABOUT.md). Chinese books and third-party archives retain the original content language.
 

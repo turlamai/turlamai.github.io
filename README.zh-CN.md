@@ -25,6 +25,7 @@
 | [Threadly](https://threadly.jrtx.site/) | 在原生桌面窗口中阅读和搜索 Racket 社区论坛。 |
 | [SyncPilot](https://syncpilot.jrtx.site/) | 在 Linux 桌面窗口中管理官方 Resilio Sync 守护进程。 |
 | [Bitsmith](https://bitsmith.jrtx.site/) | HEX、S19、BIN 固件镜像解析/编辑原型，尚无正式安装包。 |
+| [FileBoundary](https://github.com/turlamai/fileboundary) | 内部 Windows 文件加密韧性工具：加密状态清单、经验证的离线恢复与对抗性研究；仅限所有者使用。 |
 
 [关于与隐私](docs/ABOUT.zh-CN.md)。中文书站和第三方归档保留原文语言。
 

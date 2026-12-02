@@ -4,6 +4,8 @@
 
 **Decision revision: 2026-11-25-portfolio-revision.** Amends the 2026-11-23-payback-delist decision: MoveBit stays in commercialization with its narrowed macOS + Windows scope; Taskly, Booklight and PodLens re-line from rivet to glaze; Fulcrum stays quality-first as the three-platform flagship.
 
+**Decision revision: 2026-12-02-fileboundary-internal.** Amends the current rule: FileBoundary joins the portfolio as an internal-only product — owner-use Windows security research tooling (transparent file-encryption resilience: inventory, verified offline recovery, adversarial research). Not sold, not publicly distributed, no commercial workstream; its keys and update channel are managed in the family vault like every other product.
+
 **Decision revision: 2026-12-02-pitboard-paid-journal.** Amends the current rule: Pitboard moves from the free community tools group to Publishing as a hosted paid weekly journal (¥199/year, single SKU, one-time Alipay Vibe Pay web collection, manual renewal). Authorized by the repo's [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md) decision, which supersedes its 2026-10 free-reading authorization; the repo's ROADMAP owns the launch gates.
 
 ## Current rule
@@ -28,6 +30,7 @@ This is **not** a promise that every future edition will be free forever. Any fu
 | Reading | Booklight, PodLens, HackDigest | Reading/listening quality, BYOK privacy and recovery; no hosted paid Pro plans |
 | Automotive | Autarx, FlashPilot, gPTP Studio, Bitsmith | Semantic correctness, device/hardware evidence and secure engineering tools; no commercial licensing |
 | Community and free tools | Threadly, SyncPilot | Free community tools, accurately labeled; no paywalls |
+| Internal tools | FileBoundary | Owner-use only; not sold or publicly distributed; Windows security research tooling with a rivet-signed update channel |
 | Publishing | **Publy**, **Pitboard** | Active commercial exceptions: Publy under its PRICING decision's gates and open work; Pitboard as the paid automotive weekly journal under repo decision `2026-12-paid-journal-1` |
 | Content | Racket Programming | Publication and attribution, not products to paywall |
 

@@ -4,6 +4,8 @@
 
 **决策版本：2026-11-25-portfolio-revision。** 修订 2026-11-23-payback-delist 决策：MoveBit 保留商业化及收窄后的 macOS + Windows 范围；Taskly、Booklight、PodLens 由 rivet 线改为 glaze 线；Fulcrum 保持 quality-first，定位三平台旗舰。
 
+**决策版本：2026-12-02-fileboundary-internal。** 修订当前规则：FileBoundary 以仅内部产品加入产品组合——所有者自用的 Windows 安全研究工具（透明文件加密韧性：加密状态清单、经验证的离线恢复、对抗性研究）。不售卖、不对外分发、无商业工作流；其密钥与更新通道与其他产品一样纳入家族密钥仓管理。
+
 **决策版本：2026-12-02-pitboard-paid-journal。** 修订当前规则：Pitboard 由社区免费工具组移入出版发行组，重新分类为托管付费周刊（¥199/年、单 SKU、支付宝 Vibe Pay 网页一次性收款、手动续订）。授权依据为 pitboard 仓库的 [`2026-12-paid-journal-1`](https://github.com/turlamai/pitboard/blob/main/AGENTS.md) 决策（取代其 2026-10 免费阅读授权）；上线门禁以该仓 ROADMAP 为准。
 
 ## 当前规则
@@ -28,6 +30,7 @@
 | 阅读学习 | Booklight、PodLens、HackDigest | 阅读/听读、BYOK 隐私、缓存与恢复，不做付费托管 Pro |
 | 汽车工程 | Autarx、FlashPilot、gPTP Studio、Bitsmith | 正确性、真实环境/硬件验证、工程可靠性，不接商业授权 |
 | 社区与免费工具 | Threadly、SyncPilot | 免费社区工具，真实标注状态，不设付费门禁 |
+| 内部工具 | FileBoundary | 仅限所有者使用；不售卖、不对外分发；Windows 安全研究工具，rivet 签名更新通道 |
 | 出版发行 | **Publy**、**Pitboard** | 商业化例外：Publy 以其收费决策门禁与事项为准；Pitboard 为付费汽车行业周刊，以仓库决策 `2026-12-paid-journal-1` 为准 |
 | 内容网站 | Racket 程序设计 | 聚焦内容、来源和维护，不将内容收费隔离 |
 
