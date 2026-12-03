@@ -160,3 +160,6 @@ html[data-theme="dark"] .product-cta { color: var(--kit-accent); }
 /* ---------- Icon visibility per theme ---------- */
 html[data-theme="light"] .kit-icon-moon { display: none; }
 html[data-theme="dark"] .kit-icon-sun { display: none; }
+
+/* Ported from the old hand-edited family.css (drift issue site-kit#6): */
+.kit-footer-bottom a { color: inherit; font-size: inherit; }
