@@ -4,6 +4,14 @@
 
 Status: adopted family-wide **target contract** (2026-11-03), not evidence that any existing product or installer has passed it. Read [product delivery](PRODUCT-STANDARD.md), [distribution and signing](DISTRIBUTION.md), [portfolio decisions](../PORTFOLIO.md), and each repository's product-specific release and update contract before changing a pipeline. A shared rule must not override a shipped updater's signed-feed schema, a third-party marketplace convention, or a deliberately staged release gate.
 
+## Stable release authorization — 2026-12-11 owner decision
+
+For first-party automatic stable releases, an explicitly authorized, reviewed and merged `release/v<version>` PR targeting the default branch replaces permanent per-product `*_STABLE_RELEASE_APPROVED` variables. Verify the merged PR identity and exact candidate commit through GitHub; the PR must change the declared version source (or explicitly request recovery of an unpublished version). A normal development push, arbitrary tag or branch name alone is not authorization. Keep default-branch protection and review requirements; do not treat an unprotected PR name as a substitute for review.
+
+Require exact-commit default-branch CI and product-specific acceptance before tagging, and independently verify the same authorization and evidence before stable publication, including manually dispatched tag workflows. Preserve all signing credentials, updater trust roots, native acceptance, inventory and digest checks. Recovery may use a new reviewed release PR for the still-unpublished version, with fresh acceptance on its merge commit. Never move an existing tag or replace published bytes. A failed dispatch may be retried only against the original verified tag/commit after checking existing runs and publication state. Do not introduce new permanent approval switches.
+
+Roll out by reviewed product PR; until its migration is merged and validated, retain the old gate. This policy does not itself publish any product.
+
 ## Classification and user-facing artifacts
 
 | Type | Release surface | Do not publish |
